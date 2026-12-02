@@ -37,6 +37,7 @@ On the website, there are some image files, and login button. When `login` butto
 
 Simple credentials such as `admin`:`admin`, `admin`:`password` and etc were tried, but nothing was successful.
 
+---
 ### Directory Brute-Force
 <img width="721" height="948" alt="image" src="https://github.com/user-attachments/assets/f8a2dbd5-6742-4d5e-a685-edc19422ea2d" />
 <img width="861" height="787" alt="image" src="https://github.com/user-attachments/assets/a7042a3f-fae4-4c91-9c2f-d8ab5e11f7c0" />
