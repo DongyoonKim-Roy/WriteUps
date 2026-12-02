@@ -46,3 +46,6 @@ Fromt `Directory Brute-Force` there are some directories. In the `/images/upload
 
 ---
 ### SQLi
+<img width="464" height="267" alt="image" src="https://github.com/user-attachments/assets/3c48bfef-79bc-4e21-8a77-0cc5423c5c60" />
+<img width="607" height="377" alt="image" src="https://github.com/user-attachments/assets/4f59257e-73fa-479b-a8af-ef83b24cbfe9" />
+<img width="880" height="738" alt="image" src="https://github.com/user-attachments/assets/712df762-c2fa-4288-bf76-f2a7f3b27254" />
