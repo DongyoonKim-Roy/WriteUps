@@ -43,3 +43,6 @@ Simple credentials such as `admin`:`admin`, `admin`:`password` and etc were trie
 <img width="861" height="787" alt="image" src="https://github.com/user-attachments/assets/a7042a3f-fae4-4c91-9c2f-d8ab5e11f7c0" />
 
 Fromt `Directory Brute-Force` there are some directories. In the `/images/uploads` directory, there are uploaded multiple images. 
+
+---
+### SQLi
