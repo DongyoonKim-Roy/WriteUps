@@ -31,7 +31,13 @@ The `nmap` scan revealed that port `22` (SSH) and `80` (HTTP) were open on the t
 <img width="1068" height="1016" alt="image" src="https://github.com/user-attachments/assets/5af1e080-bda6-4d4d-9273-bbed5e07ccd2" />
 <img width="1083" height="759" alt="image" src="https://github.com/user-attachments/assets/aba136ec-1840-4ce5-a8c8-da14f6030a72" />
 
-On the website, there are some image files, and login button. When login button was clicked, login page was showed up.
+On the website, there are some image files, and login button. When `login` button was clicked, login page was showed up.
 
 <img width="641" height="359" alt="image" src="https://github.com/user-attachments/assets/68ec825c-939b-407b-8641-357d739e4a62" />
+
+Simple credentials such as `admin`:`admin`, `admin`:`password` and etc were tried, but nothing was successful.
+
+### Directory Brute-Force
+<img width="721" height="948" alt="image" src="https://github.com/user-attachments/assets/f8a2dbd5-6742-4d5e-a685-edc19422ea2d" />
+<img width="861" height="787" alt="image" src="https://github.com/user-attachments/assets/a7042a3f-fae4-4c91-9c2f-d8ab5e11f7c0" />
 
