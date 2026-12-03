@@ -89,10 +89,13 @@ Try to change user with the given information, but it wasn't successful.
 <img width="521" height="54" alt="image" src="https://github.com/user-attachments/assets/357d7e07-0115-4825-bf6d-bb406809d12c" />
 <img width="659" height="730" alt="image" src="https://github.com/user-attachments/assets/a352418a-a28b-49c0-8a74-508b1aa0c19a" />
 
-
 To connecet `mysql` in the `loaclhost`, chisel was uploaded, and found credential was used. In `Magic` database, `login` table was found, and new credential `admin` : `Th3s3usW4sK1ng` was found. 
 
 <img width="284" height="95" alt="image" src="https://github.com/user-attachments/assets/ff7c8b59-1f58-4758-b55a-549bb8041b68" />
 <img width="662" height="35" alt="image" src="https://github.com/user-attachments/assets/aa0275e1-a41b-46f2-a121-064e753efafe" />
 
-With the credential, logged in as user `theseus` was successful. `user.txt` flag was found 
+With the credential, logged in as user `theseus` was successful. `user.txt` flag was found.
+
+---
+# Shell as root
+## Enumeration
