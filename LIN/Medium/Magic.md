@@ -57,7 +57,7 @@ On the `login` page, blank space was not accepted, so SQLi with `' or 1=1 -- -` 
 
 Text file tried to upload, but it wasn't successful. Also, Changed `content-type` to `image/jpg`. It wasn't successful either.  
 
-<img width="206" height="32" alt="image" src="https://github.com/user-attachments/assets/df38b996-a82a-4320-9cc2-703339ece8fa" />
+<img width="206" height="32" alt="image" src="https://github.com/user-attachments/assets/df38b996-a82a-4320-9cc2-703339ece8fa" />\
 <img width="276" height="66" alt="image" src="https://github.com/user-attachments/assets/e1021733-63a8-459b-8416-79372b203889" />
 <img width="1078" height="834" alt="image" src="https://github.com/user-attachments/assets/263852a5-e26d-4e73-9662-d1bbfcc9ae5b" />
 
