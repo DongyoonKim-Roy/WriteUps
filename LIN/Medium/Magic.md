@@ -119,3 +119,5 @@ To check what `/bin/sysinfo` uses, `strings /bin/sysinfo` was executed and `fdis
 <img width="617" height="184" alt="image" src="https://github.com/user-attachments/assets/fff36993-c9df-44b1-a0a0-7b20b214e3a7" />
 <img width="233" height="42" alt="image" src="https://github.com/user-attachments/assets/c366f84d-d0ac-4541-afa9-ad95631b8380" />
 
+custom `fdisk` was created to copy `/bin/bash` to `/bin/toy` and gave `chmod 4777` permission to execute it anyone as `root`. Then, add `/tmp` to `$PATH`.
+After, all the setup, `sysinfo` was executed and it created `toy`. Then, `/tmp/toy -p` was executed and shell as `root` was successful and `root.txt` was found. 
