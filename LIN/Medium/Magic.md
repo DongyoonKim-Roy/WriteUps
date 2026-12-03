@@ -116,7 +116,7 @@ To check what `/bin/sysinfo` uses, strings `/bin/sysinfo` was executed, which sh
 ## fdisk
 <img width="307" height="90" alt="image" src="https://github.com/user-attachments/assets/8575babc-ba13-43aa-b223-1067a8d3a61b" />
 <img width="840" height="82" alt="image" src="https://github.com/user-attachments/assets/a39e0330-18fa-466f-ba46-e483027d4a33" />
-<img width="617" height="184" alt="image" src="https://github.com/user-attachments/assets/fff36993-c9df-44b1-a0a0-7b20b214e3a7" />
+<img width="617" height="184" alt="image" src="https://github.com/user-attachments/assets/fff36993-c9df-44b1-a0a0-7b20b214e3a7" />\
 <img width="233" height="42" alt="image" src="https://github.com/user-attachments/assets/c366f84d-d0ac-4541-afa9-ad95631b8380" />
 
 A custom `fdisk` was created that copies `/bin/bash` to `/tmp/toy` and sets `chmod 4777` so anyone can execute it as `root`. Then `/tmp` was added to `$PATH`. After all the setup, `sysinfo` was executed and it created `toy`. Running `/tmp/toy -p` successfully gave a `root` shell, and the `root.txt` flag was found.
