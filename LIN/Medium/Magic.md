@@ -59,5 +59,7 @@ Text file tried to upload, but it wasn't successful. Also, Changed `content-type
 
 <img width="206" height="32" alt="image" src="https://github.com/user-attachments/assets/df38b996-a82a-4320-9cc2-703339ece8fa" />\
 <img width="276" height="66" alt="image" src="https://github.com/user-attachments/assets/e1021733-63a8-459b-8416-79372b203889" />
-<img width="1078" height="834" alt="image" src="https://github.com/user-attachments/assets/263852a5-e26d-4e73-9662-d1bbfcc9ae5b" />
+<img width="976" height="664" alt="image" src="https://github.com/user-attachments/assets/7b65a3dd-472b-4ef9-a95e-4b7d1998df7a" />
+
+`jpg` file was editied, and `php` code was inserted to the file. It was uploaded. `whoami` command was executed but nothing happened. It just shows original image.
 
