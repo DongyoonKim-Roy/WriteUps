@@ -99,3 +99,6 @@ With the credential, logged in as user `theseus` was successful. `user.txt` flag
 ---
 # Shell as root
 ## Enumeration
+<img width="706" height="69" alt="image" src="https://github.com/user-attachments/assets/06035eed-1c4a-4f97-8218-45c6bcbd9a08" />
+<img width="435" height="38" alt="image" src="https://github.com/user-attachments/assets/4c80e98a-cacd-45b7-a9ab-6b2744449949" />
+
