@@ -87,8 +87,8 @@ During enumeration, `linpeas` was uploaded and executed, but nothing was found. 
 Try to change user with the given information, but it wasn't successful.
 
 <img width="521" height="54" alt="image" src="https://github.com/user-attachments/assets/357d7e07-0115-4825-bf6d-bb406809d12c" />
-<img width="643" height="603" alt="image" src="https://github.com/user-attachments/assets/40d50e6a-16be-4a26-b398-1b4ba16174b0" />
-<img width="290" height="126" alt="image" src="https://github.com/user-attachments/assets/5a70a4d5-f5cb-4a5e-863a-3dc543ba6afc" />
+<img width="659" height="730" alt="image" src="https://github.com/user-attachments/assets/a352418a-a28b-49c0-8a74-508b1aa0c19a" />
+
 
 To connecet `mysql` in the `loaclhost`, chisel was uploaded, and found credential was used. In `Magic` database, `login` table was found, and new credential `admin` : `Th3s3usW4sK1ng` was found. 
 
