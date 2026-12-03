@@ -63,3 +63,7 @@ Text file tried to upload, but it wasn't successful. Also, Changed `content-type
 
 `jpg` file was editied, and `php` code was inserted to the file. It was uploaded. `whoami` command was executed but nothing happened. It just shows original image.
 
+<img width="577" height="488" alt="image" src="https://github.com/user-attachments/assets/fc2a43b1-379f-49df-a863-bb984d782844" />
+<img width="639" height="143" alt="image" src="https://github.com/user-attachments/assets/f45ef26f-d0b8-4078-8b76-9ff1e669a773" />
+
+File name changed to `php.jpg` and command was executed successful and shows `id`
