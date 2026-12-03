@@ -113,6 +113,7 @@ After executing `/bin/sysinfo`, it showed a lot of information.
 
 To check what `/bin/sysinfo` uses, strings `/bin/sysinfo` was executed, which showed that it calls `fdisk`. Since it doesn’t specify the full path, it is possible to execute a malicious `fdisk` from `/tmp/fdisk` or the current directory.
 
+---
 ## fdisk
 <img width="307" height="90" alt="image" src="https://github.com/user-attachments/assets/8575babc-ba13-43aa-b223-1067a8d3a61b" />
 <img width="840" height="82" alt="image" src="https://github.com/user-attachments/assets/a39e0330-18fa-466f-ba46-e483027d4a33" />
