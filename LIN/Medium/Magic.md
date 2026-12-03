@@ -51,3 +51,9 @@ Fromt `Directory Brute-Force` there are some directories. In the `/images/upload
 <img width="880" height="738" alt="image" src="https://github.com/user-attachments/assets/712df762-c2fa-4288-bf76-f2a7f3b27254" />
 
 On the `login` page, blank space was not accepted, so SQLi with `' or 1=1 -- -` was tried from the `BurpSuite` and the payload bypassed. Then `upload` page was opened.
+
+<img width="360" height="348" alt="image" src="https://github.com/user-attachments/assets/174a1f5a-da56-415b-bec2-5da01b7135c6" />
+<img width="585" height="97" alt="image" src="https://github.com/user-attachments/assets/476ea52f-3cee-407f-983d-30e9b6fbfdd0" />
+
+Text file tried to upload, but it wasn't successful. Also, Changed `content-type` to `image/jpg`. It wasn't successful either.  
+
