@@ -116,7 +116,7 @@ To check what `/bin/sysinfo` uses, `strings /bin/sysinfo` was executed and `fdis
 ## fdisk
 <img width="307" height="90" alt="image" src="https://github.com/user-attachments/assets/8575babc-ba13-43aa-b223-1067a8d3a61b" />
 <img width="840" height="82" alt="image" src="https://github.com/user-attachments/assets/a39e0330-18fa-466f-ba46-e483027d4a33" />
-<img width="617" height="184" alt="image" src="https://github.com/user-attachments/assets/fff36993-c9df-44b1-a0a0-7b20b214e3a7" />
+<img width="617" height="184" alt="image" src="https://github.com/user-attachments/assets/fff36993-c9df-44b1-a0a0-7b20b214e3a7" />\
 <img width="233" height="42" alt="image" src="https://github.com/user-attachments/assets/c366f84d-d0ac-4541-afa9-ad95631b8380" />
 
 custom `fdisk` was created to copy `/bin/bash` to `/bin/toy` and gave `chmod 4777` permission to execute it anyone as `root`. Then, add `/tmp` to `$PATH`.
