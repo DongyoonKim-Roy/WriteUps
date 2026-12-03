@@ -108,7 +108,7 @@ From `linpeas`, the fact that user is in `users` group is found. Then `SUID` was
 
 After execute `/bin/sysinfo`, it shows many information.
 
-<img width="358" height="35" alt="image" src="https://github.com/user-attachments/assets/0279a7d1-d3e5-4f8b-b4ef-e3ba376392b5" />
+<img width="358" height="35" alt="image" src="https://github.com/user-attachments/assets/0279a7d1-d3e5-4f8b-b4ef-e3ba376392b5" />\
 <img width="445" height="117" alt="image" src="https://github.com/user-attachments/assets/1570ee4d-8693-4c77-8c8d-76e1afdde82e" />
 
 To check what `/bin/sysinfo` uses, `strings /bin/sysinfo` was executed and `fdisk` was used if `sysinfo` is executed. Since it doesn't specifies directory, it is possible to execute `fdisk`, `/tmp/fdisk`, or any `fdisk` where I am in.
